@@ -6,8 +6,7 @@
 */
 window.LSG_CONFIG = {
   enabledBooks: [
-    "Esther",
-    "Ruth"
+    "Esther"
   ],
   defaultBook: "Esther"
 };
